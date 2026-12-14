@@ -51,21 +51,21 @@
   gap: 1.25rem;
   padding: 1.75rem;
   color: var(--text-primary);
-  background: var(--card-bg);
+  background: var(--bg-card);
   border: 1px solid var(--border-color);
-  border-radius: 12px;
+  border-radius: var(--border-radius);
   text-decoration: none;
   transition: transform 0.2s ease, border-color 0.2s ease;
 }
 
 .contact-card:hover {
   transform: translateY(-4px);
-  border-color: var(--accent-color);
+  border-color: var(--accent);
 }
 
 .contact-card > i {
   font-size: 2rem;
-  color: var(--accent-color);
+  color: var(--accent);
 }
 
 .contact-card h3 {

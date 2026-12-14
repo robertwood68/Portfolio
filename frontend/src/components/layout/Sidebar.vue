@@ -1,11 +1,62 @@
+<template>
+  <div>
+    <button
+        v-if="mobileOpen"
+        class="sidebar-backdrop"
+        type="button"
+        aria-label="Close navigation menu"
+        @click="emit('close')"
+    ></button>
 
+    <aside
+        class="app-sidebar"
+        :class="{ 'mobile-open': mobileOpen }"
+    >
+      <div class="sidebar-profile">
+        <img
+            src="/images/Liz&Rob.jpg"
+            alt="Robert Wood"
+            class="profile-image"
+        />
+
+        <h2>Robert Wood</h2>
+        <p>Software Engineer</p>
+      </div>
+
+      <nav class="sidebar-nav">
+        <button
+            v-for="item in navigation"
+            :key="item.id"
+            type="button"
+            class="sidebar-link"
+            :class="{ active: activeSection === item.id }"
+            @click="navigateTo(item.id)"
+        >
+          <i class="bi" :class="item.icon"></i>
+          <span>{{ item.label }}</span>
+        </button>
+      </nav>
+
+      <div class="sidebar-footer">
+        <ThemeToggle />
+      </div>
+    </aside>
+  </div>
+</template>
 
 <script setup>
 import { ref } from 'vue'
-import { useRouter } from 'vue-router'
 import ThemeToggle from './ThemeToggle.vue'
 
-const router = useRouter()
+defineProps({
+  mobileOpen: {
+    type: Boolean,
+    default: false
+  }
+})
+
+const emit = defineEmits(['close'])
+
 const activeSection = ref('home')
 
 const navigation = [
@@ -24,50 +75,8 @@ function navigateTo(id) {
     behavior: 'smooth',
     block: 'start'
   })
-}
-</script>
 
-
-<template>
-  <aside class="app-sidebar">
-    <div class="sidebar-profile">
-      <img
-          src="/images/Liz&Rob.jpg"
-          alt="Robert Wood"
-          class="profile-image"
-      />
-
-      <h2>Robert Wood</h2>
-      <p>Software Engineer</p>
-    </div>
-
-    <nav class="sidebar-nav">
-      <button
-          v-for="item in navigation"
-          :key="item.id"
-          type="button"
-          class="sidebar-link"
-          :class="{ active: activeSection === item.id }"
-          @click="navigateTo(item.id)"
-      >
-        <i class="bi" :class="item.icon"></i>
-        <span>{{ item.label }}</span>
-      </button>
-    </nav>
-
-    <div class="sidebar-footer">
-      <ThemeToggle />
-    </div>
-  </aside>
-</template>
-
-<script>
-import ThemeToggle from './ThemeToggle.vue'
-
-export default {
-  components: {
-    ThemeToggle
-  }
+  emit('close')
 }
 </script>
 
@@ -184,8 +193,29 @@ export default {
 /* Mobile */
 @media (max-width: 768px) {
   .app-sidebar {
+    top: var(--header-height);
+    height: calc(100dvh - var(--header-height));
     width: 240px;
     transform: translateX(-100%);
+    transition: transform var(--transition-speed) ease;
+  }
+
+  .app-sidebar.mobile-open {
+    transform: translateX(0);
+  }
+
+  .sidebar-backdrop {
+    position: fixed;
+    inset: 0;
+    z-index: 1020;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.5);
+    border: none;
+  }
+
+  .sidebar-footer {
+    display: none;
   }
 }
 </style>

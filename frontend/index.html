@@ -1,18 +1,23 @@
 <!doctype html>
-<html lang="en">
-  <head>
-    <meta charset="UTF-8" />
-    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>frontend</title>
-    <script>
-      const savedTheme = localStorage.getItem("portfolio-theme") || 'dark'
-      document.documentElement.setAttribute('data-bs-theme', savedTheme)
-    </script>
-    <script src="/javascripts/confetti.js"></script>
-  </head>
-  <body>
-    <div id="app"></div>
-    <script type="module" src="/src/main.js"></script>
-  </body>
+<html lang="en-US">
+    <head>
+        <meta charset="UTF-8" />
+        <link rel="icon" type="image/x-icon" href="/images/logo.png" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <meta name="theme-color" content="#111827" />
+        <meta name="description" content="Robert Wood's software engineering portfolio, featuring professional experience, technical skills, and personal projects." />
+        <title>Robert Wood | Software Engineer</title>
+
+        <script>
+            const savedTheme = localStorage.getItem("portfolio-theme") || "dark"
+            document.documentElement.setAttribute("data-bs-theme", savedTheme)
+        </script>
+
+        <script src="/javascripts/confetti.js"></script>
+    </head>
+
+    <body>
+        <div id="app"></div>
+        <script type="module" src="/src/main.js"></script>
+    </body>
 </html>

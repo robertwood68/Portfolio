@@ -1,20 +1,26 @@
-# Use an official Node.js runtime as the base image
-FROM node:18.13.0
 
-# Set the working directory in the container
-WORKDIR /
+# Build stage
+FROM node:22-alpine AS builder
 
-# Copy the package.json and package-lock.json to the container
-COPY package*.json ./
+WORKDIR /app/frontend
 
-# Install project dependencies
-RUN npm install
+COPY frontend/package*.json ./
+RUN npm ci
 
-# Copy the rest of your application's source code to the container
-COPY . .
+COPY frontend/ ./
+RUN npm run build
 
-# Expose the port your app will run on
-EXPOSE 2048
+# Production stage
+FROM node:22-alpine
 
-# Define the command to run your Node.js application
-CMD [ "node", "./bin/www" ]
+WORKDIR /app
+
+COPY --from=builder /app/frontend/dist ./dist
+COPY server.js ./server.js
+
+ENV NODE_ENV=production
+ENV PORT=8814
+
+EXPOSE 8814
+
+CMD ["node", "server.js"]

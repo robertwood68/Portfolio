@@ -20,7 +20,7 @@ defineEmits(['close'])
 
 <template>
   <div class="project-modal-backdrop" @click.self="$emit('close')">
-    <div class="project-modal">
+    <div class="project-modal" role="dialog" aria-modal="true" :aria-label="title">
       <button
           class="modal-close"
           type="button"
@@ -72,7 +72,7 @@ defineEmits(['close'])
   position: relative;
   width: 100%;
   max-width: 1000px;
-  max-height: 90vh;
+  max-height: 90dvh;
   overflow-y: auto;
   padding: 2.5rem;
   color: var(--text-primary);
@@ -190,7 +190,7 @@ defineEmits(['close'])
   }
 
   .project-modal {
-    max-height: 95vh;
+    max-height: 95dvh;
     padding: 1.5rem;
   }
 }
