@@ -13,11 +13,13 @@
         :class="{ 'mobile-open': mobileOpen }"
     >
       <div class="sidebar-profile">
-        <img
-            src="/images/Liz&Rob.jpg"
-            alt="Robert Wood"
-            class="profile-image"
-        />
+        <div class="profile-image-container">
+          <img
+              src="/images/Liz&Rob.jpg"
+              alt="Robert Wood"
+              class="profile-image"
+          />
+        </div>
 
         <h2>Robert Wood</h2>
         <p>Software Engineer</p>
@@ -115,14 +117,22 @@ function navigateTo(id) {
   margin-bottom: 3rem;
 }
 
-.profile-image {
-  width: 140px;
-  height: 140px;
-  object-fit: cover;
-  object-position: center;
+.profile-image-container {
+  width: 200px;
+  height: 200px;
   border-radius: 50%;
-  border: 4px solid var(--accent);
-  margin-bottom: 1.25rem;
+  overflow: hidden;
+  margin: 0 auto 20px;
+  border: 2px solid var(--accent);
+  padding: 3px;
+}
+
+.profile-image {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transform: scale(2.7) translateX(2%);
+  object-position: center 38%;
 }
 
 .sidebar-profile h2 {
