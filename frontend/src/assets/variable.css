@@ -1,0 +1,63 @@
+
+/* ========================================
+   Shared Design Variables
+======================================== */
+
+:root {
+    --sidebar-width: 260px;
+    --header-height: 72px;
+    --content-max-width: 1400px;
+
+    --border-radius: 12px;
+    --transition-speed: 200ms;
+
+    --font-family: 'Inter', system-ui, -apple-system, BlinkMacSystemFont,
+    'Segoe UI', sans-serif;
+}
+
+/* ========================================
+   Light Theme
+======================================== */
+
+:root,
+[data-bs-theme="light"] {
+    color-scheme: light;
+
+    --bg-primary: #f5f7fa;
+    --bg-secondary: #eef1f5;
+    --bg-card: #ffffff;
+
+    --text-primary: #172033;
+    --text-secondary: #526078;
+    --text-muted: #8490a3;
+
+    --border-color: #dce2ea;
+
+    --accent: #3478f6;
+    --accent-hover: #2563d9;
+
+    --shadow: 0 4px 12px rgba(23, 32, 51, 0.06);
+}
+
+/* ========================================
+   Dark Theme
+======================================== */
+
+[data-bs-theme="dark"] {
+    color-scheme: dark;
+
+    --bg-primary: #111827;
+    --bg-secondary: #1a2435;
+    --bg-card: #202c3e;
+
+    --text-primary: #f1f5f9;
+    --text-secondary: #b0bdcf;
+    --text-muted: #8493a8;
+
+    --border-color: #344156;
+
+    --accent: #5793ff;
+    --accent-hover: #78a9ff;
+
+    --shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+}
