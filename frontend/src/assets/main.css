@@ -45,6 +45,13 @@ h6 {
 
 p {
     color: var(--text-secondary);
+    font-size: 1rem;
+    line-height: 1.75;
+}
+
+small,
+.text-muted {
+    font-size: 0.875rem;
 }
 
 a {

@@ -46,8 +46,9 @@
   </div>
 </template>
 
+
 <script setup>
-import { ref } from 'vue'
+import { ref, onMounted, onUnmounted } from 'vue'
 import ThemeToggle from './ThemeToggle.vue'
 
 defineProps({
@@ -59,11 +60,14 @@ defineProps({
 
 const emit = defineEmits(['close'])
 
-const activeSection = ref('home')
+const activeSection = ref('about')
+
+let sectionObserver = null
 
 const navigation = [
-  { id: 'home', label: 'Home', icon: 'bi-house-door' },
-  { id: 'about', label: 'About Me', icon: 'bi-person' },
+  { id: 'about', label: 'About', icon: 'bi-person' },
+  { id: 'education', label: 'Education', icon: 'bi-mortarboard' },
+  { id: 'achievements', label: 'Achievements', icon: 'bi-trophy' },
   { id: 'experience', label: 'Experience', icon: 'bi-briefcase' },
   { id: 'skills', label: 'Skills', icon: 'bi-code-slash' },
   { id: 'projects', label: 'Projects', icon: 'bi-folder' },
@@ -80,6 +84,46 @@ function navigateTo(id) {
 
   emit('close')
 }
+
+onMounted(() => {
+  const sections = navigation
+      .map(item => document.getElementById(item.id))
+      .filter(Boolean)
+
+  sectionObserver = new IntersectionObserver(
+      (entries) => {
+        const visibleSections = entries.filter(
+            entry => entry.isIntersecting
+        )
+
+        if (visibleSections.length === 0) return
+
+        const currentSection = visibleSections.reduce((closest, entry) => {
+          const entryDistance = Math.abs(
+              entry.boundingClientRect.top - window.innerHeight * 0.4
+          )
+
+          const closestDistance = Math.abs(
+              closest.boundingClientRect.top - window.innerHeight * 0.4
+          )
+
+          return entryDistance < closestDistance ? entry : closest
+        })
+
+        activeSection.value = currentSection.target.id
+      },
+      {
+        rootMargin: '-35% 0px -55% 0px',
+        threshold: 0
+      }
+  )
+
+  sections.forEach(section => sectionObserver.observe(section))
+})
+
+onUnmounted(() => {
+  sectionObserver?.disconnect()
+})
 </script>
 
 <style scoped>
@@ -98,7 +142,7 @@ function navigateTo(id) {
   height: 100vh;
   height: 100dvh;
 
-  padding: 2.5rem 1.5rem;
+  padding: 2.5rem 1.75rem;
 
   background: var(--bg-secondary);
   border-right: 1px solid var(--border-color);
@@ -114,7 +158,7 @@ function navigateTo(id) {
   flex-direction: column;
   align-items: center;
   text-align: center;
-  margin-bottom: 3rem;
+  margin-bottom: 2.5rem;
 }
 
 .profile-image-container {
@@ -151,7 +195,7 @@ function navigateTo(id) {
 .sidebar-nav {
   display: flex;
   flex-direction: column;
-  gap: 0.5rem;
+  gap: 0.65rem;
 }
 
 .sidebar-link {

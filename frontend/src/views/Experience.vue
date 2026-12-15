@@ -2,189 +2,119 @@
 <template>
   <div class="experience-page">
     <div class="section-heading">
-      <h2>Experience</h2>
+      <h2>Professional Experience</h2>
       <div class="heading-accent"></div>
+      <br>
+      <a
+          href="/pdfs/Resume%20-%20November%2017,%202026.pdf"
+          class="resume-download"
+          download
+      >
+        <i class="bi bi-file-earmark-pdf"></i>
+        Download My Resume
+        <i class="bi bi-download"></i>
+      </a>
     </div>
 
-    <!-- Resume -->
-    <section class="resume-section">
-      <h3>Official Resume</h3>
-
-      <div class="resume-viewer">
-        <iframe
-            src="/pdfs/Resume%20-%20November%2017,%202026.pdf"
-            title="Official Resume"
-        ></iframe>
-      </div>
-
-      <a
-          class="resume-link"
-          href="/pdfs/Resume%20-%20November%2017,%202026.pdf"
-          target="_blank"
-          rel="noopener noreferrer"
-      >
-        Open Resume in New Tab
-        <i class="bi bi-box-arrow-up-right"></i>
-      </a>
-    </section>
-
-    <!-- Awards -->
-    <section class="awards-section">
-      <h3>Awards</h3>
-
-      <div class="timeline">
-        <div class="timeline-item">
-          <h4>Summa Cum Laude | Fall 2024</h4>
+    <div class="experience-timeline">
+      <!-- Dataforma -->
+      <article class="experience-item">
+        <div class="timeline-icon">
+          <i class="bi bi-code-slash"></i>
         </div>
-        <div class="timeline-item">
-          <h4>Dean's List | Spring 2024</h4>
+
+        <div class="experience-content">
+          <div class="experience-header">
+            <div>
+              <h3>Software Engineer</h3>
+              <h4>Dataforma, Inc.</h4>
+            </div>
+            <span class="experience-date">June 2024 – November 2026</span>
+          </div>
+
+          <ul class="experience-details">
+            <li>Plan and lead legacy module rebuilds, new feature development, and Agile project boards.</li>
+            <li>Modernize legacy JSP applications into Kotlin, GraphQL, and Vue.js modules, including migrating database interactions into Kotlin contracts.</li>
+            <li>Resolve production issues, implement enhancements, and standardize code to minimize redundancy.</li>
+            <li>Mentor interns, oversee project development, and assist with technical implementation.</li>
+            <li>Develop Claude Code skills and utilize AI-assisted workflows to streamline development.</li>
+          </ul>
+
+          <div class="experience-tags">
+            <span>Kotlin</span>
+            <span>Vue.js</span>
+            <span>GraphQL</span>
+            <span>JSP</span>
+            <span>Claude Code</span>
+          </div>
         </div>
-        <div class="timeline-item">
-          <h4>Dean's List | Fall 2023</h4>
+      </article>
+
+      <!-- Multi-Dimensional Integration -->
+      <article class="experience-item">
+        <div class="timeline-icon">
+          <i class="bi bi-cpu"></i>
         </div>
-        <div class="timeline-item">
-          <h4>Dean's List | Spring 2023</h4>
+
+        <div class="experience-content">
+          <div class="experience-header">
+            <div>
+              <h3>Software Engineer Intern</h3>
+              <h4>Multi-Dimensional Integration</h4>
+            </div>
+            <span class="experience-date">May 2023 – July 2023</span>
+          </div>
+
+          <ul class="experience-details">
+            <li>Develop PLC-based SCADA applications using Ignition.</li>
+            <li>Design control panels in AutoCAD.</li>
+            <li>Convert legacy ladder logic to Siemens and Allen-Bradley standards.</li>
+          </ul>
+
+          <div class="experience-tags">
+            <span>PLC</span>
+            <span>SCADA</span>
+            <span>Ignition</span>
+            <span>AutoCAD</span>
+            <span>Siemens</span>
+            <span>Allen-Bradley</span>
+          </div>
         </div>
-        <div class="timeline-item">
-          <h4>Dean's List | Fall 2022</h4>
+      </article>
+
+      <!-- New Living Transition Services -->
+      <article class="experience-item">
+        <div class="timeline-icon">
+          <i class="bi bi-truck"></i>
         </div>
-        <div class="timeline-item">
-          <h4>Dean's List | Spring 2022</h4>
+
+        <div class="experience-content">
+          <div class="experience-header">
+            <div>
+              <h3>Relocation and Disposal Crew</h3>
+              <h4>New Living Transition Services LLC.</h4>
+            </div>
+            <span class="experience-date">May 2016 – December 2024</span>
+          </div>
+
+          <ul class="experience-details">
+            <li>Assist clients with relocation, disposal of property and hazardous materials, and clear-out of unoccupied homes.</li>
+          </ul>
+
+          <div class="experience-tags">
+            <span>Relocation</span>
+            <span>Property Disposal</span>
+            <span>Hazardous Materials</span>
+          </div>
         </div>
-        <div class="timeline-item">
-          <h4>Dean's List | Fall 2021</h4>
-        </div>
-      </div>
-    </section>
-
-    <!-- Programming Experience -->
-    <section id="skills" class="skills-section">
-      <h3>Programming Experience</h3>
-
-      <div class="skills-grid">
-        <article class="skill-category">
-          <h4>Backend Development</h4>
-          <ul>
-            <li>Java (4 years)</li>
-            <li>Python (4 years)</li>
-            <li>Kotlin (3 years)</li>
-            <li>JSON (3 years)</li>
-            <li>C (2 years)</li>
-            <li>C++ (2 years)</li>
-            <li>C# (1 year)</li>
-            <li>Swift (1 year)</li>
-            <li>Arduino (1 year)</li>
-          </ul>
-        </article>
-
-        <article class="skill-category">
-          <h4>Frontend Development</h4>
-          <ul>
-            <li>JavaScript (4 years)</li>
-            <li>TypeScript (4 years)</li>
-            <li>HTML (4 years)</li>
-            <li>CSS (4 years)</li>
-            <li>AJAX (1 year)</li>
-            <li>PHP (1 year)</li>
-          </ul>
-        </article>
-
-        <article class="skill-category">
-          <h4>Frameworks</h4>
-          <ul>
-            <li>Vue.js (3 years)</li>
-            <li>Node.js (3 years)</li>
-            <li>Java Server Pages (3 years)</li>
-            <li>Angular.js (2 years)</li>
-            <li>Express.js (2 years)</li>
-            <li>JavaFX (2 years)</li>
-            <li>.NET Core (1 year)</li>
-            <li>.NET MAUI (1 year)</li>
-            <li>ASP.NET (1 year)</li>
-            <li>HUGO (1 year)</li>
-            <li>React.js (1 year)</li>
-            <li>Swagger (1 year)</li>
-            <li>xUnit (1 year)</li>
-          </ul>
-        </article>
-
-        <article class="skill-category">
-          <h4>Tools</h4>
-          <ul>
-            <li>Apache Tomcat</li>
-            <li>Bootstrap</li>
-            <li>Digital Ocean</li>
-            <li>Docker</li>
-            <li>Docker Compose</li>
-            <li>Draw.io</li>
-            <li>GitHub</li>
-            <li>GitHub Actions</li>
-            <li>GoDaddy</li>
-            <li>GraphQL</li>
-            <li>NGINX Proxy Manager</li>
-            <li>NuGet Package Manager</li>
-            <li>Office 365</li>
-            <li>Oracle VirtualBox</li>
-            <li>Spring Boot</li>
-            <li>VMWare</li>
-          </ul>
-        </article>
-
-        <article class="skill-category">
-          <h4>Database Management</h4>
-          <ul>
-            <li>MySQL (3+ years)</li>
-            <li>SQL Server (1 year)</li>
-            <li>SSMS (1 year)</li>
-            <li>Apache Derby (&lt;1 year)</li>
-          </ul>
-        </article>
-
-        <article class="skill-category">
-          <h4>Assembly</h4>
-          <ul>
-            <li>MIPS (3 years)</li>
-            <li>RISC-V (1 year)</li>
-          </ul>
-        </article>
-
-        <article class="skill-category">
-          <h4>Operating Systems</h4>
-          <ul>
-            <li>Windows 11</li>
-            <li>Windows 10</li>
-            <li>Windows 7</li>
-            <li>Windows XP</li>
-            <li>Linux Ubuntu 20.04</li>
-            <li>Linux Ubuntu 24.04</li>
-            <li>Linux Ubuntu Live Server 20.04</li>
-            <li>Mac OS</li>
-          </ul>
-        </article>
-
-        <article class="skill-category">
-          <h4>IDE's</h4>
-          <ul>
-            <li>Arduino IDE</li>
-            <li>CLion</li>
-            <li>Eclipse</li>
-            <li>IntelliJ IDEA Ultimate</li>
-            <li>MARS Simulator</li>
-            <li>PyCharm</li>
-            <li>Rider</li>
-            <li>Visual Studio</li>
-            <li>Visual Studio Code</li>
-            <li>Webstorm</li>
-          </ul>
-        </article>
-      </div>
-    </section>
+      </article>
+    </div>
   </div>
 </template>
 
 <style scoped>
 .experience-page {
-  max-width: 1200px;
+  max-width: 1400px;
   margin: 0 auto;
 }
 
@@ -193,7 +123,7 @@
 }
 
 .section-heading h2 {
-  font-size: clamp(2rem, 4vw, 2.75rem);
+  font-size: clamp(2.5rem, 4vw, 3.25rem);
   font-weight: 700;
   margin-bottom: 1rem;
 }
@@ -205,18 +135,124 @@
   border-radius: 4px;
 }
 
-.resume-section,
-.awards-section,
-.skills-section {
-  margin-bottom: 4rem;
+/* Experience Timeline */
+
+.experience-timeline {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  gap: 3.5rem;
+  margin-bottom: 5rem;
 }
 
-.resume-section h3,
-.awards-section h3,
-.skills-section h3 {
-  font-size: 1.6rem;
+.experience-timeline::before {
+  content: '';
+  position: absolute;
+  top: 2.5rem;
+  bottom: 2.5rem;
+  left: 2.5rem;
+  width: 3px;
+  background: var(--border-color);
+}
+
+.experience-item {
+  position: relative;
+  display: grid;
+  grid-template-columns: 5rem minmax(0, 1fr);
+  gap: 1.75rem;
+}
+
+.timeline-icon {
+  position: relative;
+  z-index: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 5rem;
+  height: 5rem;
+  color: white;
+  background: var(--accent);
+  border: 4px solid var(--bg-primary);
+  border-radius: 50%;
+  font-size: 1.8rem;
+}
+
+.experience-content {
+  min-width: 0;
+  padding-top: 0.35rem;
+}
+
+.experience-header {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 1.5rem;
+  margin-bottom: 1rem;
+}
+
+.experience-header h3 {
+  margin: 0 0 0.35rem;
+  color: var(--text-primary);
+  font-size: 1.5rem;
+  font-weight: 700;
+}
+
+.experience-header h4 {
+  margin: 0;
+  color: var(--text-secondary);
+  font-size: 1.15rem;
+  font-weight: 500;
+}
+
+.experience-date {
+  flex-shrink: 0;
+  padding: 0.4rem 0.75rem;
+  color: var(--text-primary);
+  background: var(--bg-secondary);
+  border-radius: 6px;
+  font-size: 0.95rem;
   font-weight: 600;
+}
+
+.experience-details {
+  padding-left: 1.25rem;
+  margin: 1.25rem 0;
+  color: var(--text-secondary);
+  font-size: 1rem;
+  line-height: 1.8;
+}
+
+.experience-details li {
+  padding-left: 0.25rem;
+  margin-bottom: 0.4rem;
+}
+
+.experience-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+
+.experience-tags span {
+  padding: 0.35rem 0.7rem;
+  color: var(--text-primary);
+  background: var(--bg-secondary);
+  border: 1px solid var(--border-color);
+  border-radius: 6px;
+  font-size: 0.875rem;
+  font-weight: 600;
+}
+
+/* Resume */
+
+.resume-section {
+  margin-top: 4rem;
+}
+
+.resume-section h3 {
   margin-bottom: 1.5rem;
+  font-size: 2rem;
+  font-weight: 700;
 }
 
 .resume-viewer {
@@ -240,71 +276,41 @@
   gap: 0.5rem;
   margin-top: 1rem;
   color: var(--accent);
-  font-weight: 600;
-}
-
-.timeline {
-  border-left: 2px solid var(--accent);
-  margin-left: 0.5rem;
-  padding-left: 2rem;
-}
-
-.timeline-item {
-  position: relative;
-  margin-bottom: 1.5rem;
-}
-
-.timeline-item::before {
-  content: '';
-  position: absolute;
-  left: -2.42rem;
-  top: 0.35rem;
-  width: 12px;
-  height: 12px;
-  background: var(--accent);
-  border-radius: 50%;
-}
-
-.timeline-item h4 {
   font-size: 1rem;
-  font-weight: 500;
-  margin: 0;
-}
-
-.skills-grid {
-  display: grid;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: 1.25rem;
-}
-
-.skill-category {
-  padding: 1.75rem;
-  background: var(--bg-secondary);
-  border: 1px solid var(--border-color);
-  border-radius: var(--border-radius);
-}
-
-.skill-category h4 {
-  font-size: 1.15rem;
   font-weight: 600;
-  margin-bottom: 1rem;
-  color: var(--accent);
-}
-
-.skill-category ul {
-  padding-left: 1.25rem;
-  margin: 0;
-  color: var(--text-secondary);
-}
-
-.skill-category li {
-  padding: 0.25rem 0;
-  line-height: 1.6;
 }
 
 @media (max-width: 768px) {
-  .skills-grid {
-    grid-template-columns: 1fr;
+  .experience-timeline {
+    gap: 2.5rem;
+  }
+
+  .experience-timeline::before {
+    left: 1.5rem;
+  }
+
+  .experience-item {
+    grid-template-columns: 3rem minmax(0, 1fr);
+    gap: 1rem;
+  }
+
+  .timeline-icon {
+    width: 3rem;
+    height: 3rem;
+    font-size: 1.2rem;
+  }
+
+  .experience-header {
+    flex-direction: column;
+    gap: 0.75rem;
+  }
+
+  .experience-header h3 {
+    font-size: 1.3rem;
+  }
+
+  .experience-header h4 {
+    font-size: 1.05rem;
   }
 
   .resume-viewer {

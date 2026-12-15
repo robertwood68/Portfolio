@@ -9,7 +9,7 @@ defineEmits(['close'])
   <ProjectModal
       title="BeatBuddy - Music Bot"
       logo="/images/BB.png"
-      logo-link="https://www.beatbuddybot.com"
+      logo-link="https://beatbuddy.robertwood.dev"
       @close="$emit('close')"
   >
     <section class="project-section">
@@ -82,8 +82,8 @@ defineEmits(['close'])
         After having significantly improved the bot's abilities, I developed a
         website for it while simultaneously teaching myself how to utilize HTML,
         CSS, and JavaScript, which can be found at
-        <a href="https://www.beatbuddybot.com" target="_blank" rel="noopener noreferrer">
-          www.beatbuddybot.com
+        <a href="https://beatbuddy.robertwood.dev" target="_blank" rel="noopener noreferrer">
+          beatbuddy.robertwood.dev
         </a>.
         Finally, I decided to deploy the code for the application to a VPS
         (Virtual Private Server) through

@@ -8,16 +8,24 @@
     />
 
     <main class="main-content">
-      <section id="home" class="portfolio-section">
-        <Home />
-      </section>
-
       <section id="about" class="portfolio-section">
         <About />
       </section>
 
+      <section id="education" class="portfolio-section">
+        <Education />
+      </section>
+
+      <section id="achievements" class="portfolio-section">
+        <Achievements />
+      </section>
+
       <section id="experience" class="portfolio-section">
         <Experience />
+      </section>
+
+      <section id="skills" class="portfolio-section">
+        <Skills />
       </section>
 
       <section id="projects" class="portfolio-section">
@@ -37,11 +45,13 @@ import { ref } from 'vue'
 import Header from './components/layout/Header.vue'
 import Sidebar from './components/layout/Sidebar.vue'
 
-import Home from './views/Home.vue'
 import About from './views/About.vue'
 import Experience from './views/Experience.vue'
 import Contact from './views/Contact.vue'
 import Projects from './views/Projects.vue'
+import Skills from "./views/Skills.vue";
+import Education from './views/Education.vue'
+import Achievements from "./views/Achievements.vue";
 
 const mobileMenuOpen = ref(false)
 </script>
@@ -55,7 +65,7 @@ const mobileMenuOpen = ref(false)
 .portfolio-section {
   min-height: 100vh;
   scroll-margin-top: var(--header-height);
-  padding: 3rem 4rem;
+  padding: 3.5rem clamp(1.5rem, 4vw, 5rem);
 }
 
 @media (max-width: 768px) {
@@ -65,7 +75,7 @@ const mobileMenuOpen = ref(false)
   }
 
   .portfolio-section {
-    padding: 2rem 1.25rem;
+    padding: 2.5rem 1.25rem;
   }
 }
 </style>

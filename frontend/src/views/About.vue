@@ -1,3 +1,48 @@
+<template>
+  <div class="about-page">
+    <div class="about-content">
+      <div class="section-heading">
+        <h2>About Me</h2>
+        <div class="heading-accent"></div>
+      </div>
+
+      <div class="about-information">
+        <p>
+          Welcome to my portfolio! This website is intended to serve as a resource
+          for anyone interested in learning more about me, my experience, and my
+          projects.
+        </p>
+
+        <p>
+          I'm a computer science graduate from York College of Pennsylvania.
+          As a software engineer, I specialize in fullstack development, and I
+          have a strong interest in server maintenance and security.
+        </p>
+
+        <p>
+          Use the navigation sidebar to explore the different sections of my
+          portfolio, including my education, experience, skills, projects,
+          and contact information.
+        </p>
+      </div>
+
+      <div class="about-confetti">
+        <p>
+          It isn't much, but I don't have the heart to get rid of the confetti.
+          Click the button for a good time.
+        </p>
+
+        <button
+            type="button"
+            class="btn btn-primary"
+            @click="toggleConfetti"
+        >
+          {{ confettiActive ? 'Deactivate' : 'Activate' }}
+        </button>
+      </div>
+    </div>
+  </div>
+</template>
 
 <script setup>
 import { ref } from 'vue'
@@ -15,59 +60,23 @@ function toggleConfetti() {
 }
 </script>
 
-<template>
-  <div class="about-page">
-    <div class="section-heading">
-      <h2>About Me</h2>
-      <div class="heading-accent"></div>
-    </div>
-
-    <div class="about-content">
-      <div class="about-photo">
-        <img src="/images/Liz&Rob.jpg" alt="Robert Wood">
-      </div>
-
-      <div class="about-information">
-        <h3>Hello! I'm Robert Wood.</h3>
-
-        <p>
-          I'm a computer science graduate from York College of Pennsylvania.
-          As a software engineer, I specialize in fullstack development, and I have a strong interest in server maintenance and security.
-        </p>
-      </div>
-    </div>
-
-    <div class="about-confetti">
-      <p>
-        Same as before, click the button to throw some confetti up here.
-        Always a good time.
-      </p>
-
-      <button
-          type="button"
-          class="btn btn-primary"
-          @click="toggleConfetti"
-      >
-        {{ confettiActive ? 'Deactivate' : 'Activate' }}
-      </button>
-    </div>
-  </div>
-</template>
-
 <style scoped>
 .about-page {
-  max-width: 1200px;
+  display: flex;
+  align-items: center;
+  min-height: calc(100vh - 6rem);
+  max-width: 1400px;
+  margin: 0 auto;
+}
+
+.about-content {
+  width: 100%;
+  max-width: 1150px;
   margin: 0 auto;
 }
 
 .section-heading {
-  margin-bottom: 3rem;
-}
-
-.section-heading h2 {
-  font-size: clamp(2rem, 4vw, 2.75rem);
-  font-weight: 700;
-  margin-bottom: 1rem;
+  margin-bottom: 2rem;
 }
 
 .heading-accent {
@@ -77,36 +86,17 @@ function toggleConfetti() {
   border-radius: 4px;
 }
 
-.about-content {
-  display: grid;
-  grid-template-columns: minmax(250px, 0.8fr) minmax(0, 1.2fr);
-  align-items: center;
-  gap: 3rem;
-  margin-bottom: 3rem;
-}
-
-.about-photo {
-  overflow: hidden;
-  border-radius: var(--border-radius);
-  border: 1px solid var(--border-color);
-}
-
-.about-photo img {
-  display: block;
-  width: 100%;
-  height: auto;
-}
-
-.about-information h3 {
-  font-size: 1.6rem;
-  font-weight: 600;
-  margin-bottom: 1.25rem;
+.section-heading h2 {
+  font-size: clamp(2.5rem, 4vw, 3.25rem);
+  font-weight: 700;
+  margin-bottom: 1rem;
 }
 
 .about-information p {
   color: var(--text-secondary);
-  font-size: 1.05rem;
+  font-size: 1.15rem;
   line-height: 1.9;
+  margin-bottom: 1.5rem;
 }
 
 .about-confetti {
@@ -114,7 +104,8 @@ function toggleConfetti() {
   align-items: center;
   justify-content: space-between;
   gap: 2rem;
-  padding: 2rem;
+  margin-top: 2rem;
+  padding: 1.5rem 2rem;
   background: var(--bg-secondary);
   border: 1px solid var(--border-color);
   border-radius: var(--border-radius);
@@ -123,6 +114,7 @@ function toggleConfetti() {
 .about-confetti p {
   margin: 0;
   color: var(--text-secondary);
+  font-size: 1rem;
 }
 
 .about-confetti button {
@@ -130,13 +122,9 @@ function toggleConfetti() {
 }
 
 @media (max-width: 768px) {
-  .about-content {
-    grid-template-columns: 1fr;
-    gap: 1.5rem;
-  }
-
-  .about-photo {
-    max-width: 400px;
+  .about-page {
+    min-height: auto;
+    padding: 2rem 0;
   }
 
   .about-confetti {

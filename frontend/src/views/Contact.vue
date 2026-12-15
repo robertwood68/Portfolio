@@ -1,7 +1,9 @@
-
 <template>
-  <div class="contact">
-    <h1>Contact Me</h1>
+  <div class="contact-page">
+    <div class="section-heading">
+      <h2>Contact Me</h2>
+      <div class="heading-accent"></div>
+    </div>
 
     <div class="contact-links">
       <a href="mailto:l.robertwood@gmail.com" class="contact-card">
@@ -29,14 +31,26 @@
 </template>
 
 <style scoped>
-.contact {
-  max-width: 900px;
+.contact-page {
+  max-width: 1400px;
   margin: 0 auto;
 }
 
-.contact h1 {
-  margin-bottom: 2.5rem;
-  color: var(--text-primary);
+.section-heading {
+  margin-bottom: 3rem;
+}
+
+.section-heading h2 {
+  font-size: clamp(2.5rem, 4vw, 3.25rem);
+  font-weight: 700;
+  margin-bottom: 1rem;
+}
+
+.heading-accent {
+  width: 65px;
+  height: 4px;
+  background: var(--accent);
+  border-radius: 4px;
 }
 
 .contact-links {
@@ -70,12 +84,15 @@
 
 .contact-card h3 {
   margin: 0 0 0.4rem;
-  font-size: 1.15rem;
+  font-size: 1.2rem;
+  font-weight: 700;
 }
 
 .contact-card p {
   margin: 0;
   color: var(--text-secondary);
+  font-size: 1rem;
+  line-height: 1.6;
   overflow-wrap: anywhere;
 }
 
