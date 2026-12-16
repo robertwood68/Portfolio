@@ -1,27 +1,3 @@
-
-<script setup>
-defineProps({
-  title: {
-    type: String,
-    required: true
-  },
-  logo: {
-    type: String,
-    required: true
-  },
-  logoLink: {
-    type: String,
-    default: null
-  },
-  logoClass: {
-    type: String,
-    default: null
-  }
-})
-
-defineEmits(['close'])
-</script>
-
 <template>
   <div class="project-modal-backdrop" @click.self="$emit('close')">
     <div class="project-modal" role="dialog" aria-modal="true" :aria-label="title">
@@ -59,6 +35,41 @@ defineEmits(['close'])
   </div>
 </template>
 
+<script setup>
+import { onMounted, onUnmounted } from 'vue'
+
+defineProps({
+  title: { type: String, required: true },
+  logo: { type: String, required: true },
+  logoLink: { type: String, default: null },
+  logoClass: { type: String, default: null }
+})
+
+defineEmits(['close'])
+
+let previousBodyOverflow = ''
+let previousBodyPaddingRight = ''
+
+onMounted(() => {
+  previousBodyOverflow = document.body.style.overflow
+  previousBodyPaddingRight = document.body.style.paddingRight
+
+  const scrollbarWidth =
+      window.innerWidth - document.documentElement.clientWidth
+
+  document.body.style.overflow = 'hidden'
+
+  if (scrollbarWidth > 0) {
+    document.body.style.paddingRight = `${scrollbarWidth}px`
+  }
+})
+
+onUnmounted(() => {
+  document.body.style.overflow = previousBodyOverflow
+  document.body.style.paddingRight = previousBodyPaddingRight
+})
+</script>
+
 <style scoped>
 /* Modal layout */
 .project-modal-backdrop {
@@ -70,6 +81,7 @@ defineEmits(['close'])
   justify-content: center;
   padding: 2rem;
   background: rgba(0, 0, 0, 0.7);
+  overscroll-behavior: contain;
 }
 
 .project-modal {
@@ -78,23 +90,38 @@ defineEmits(['close'])
   max-width: 1000px;
   max-height: 90dvh;
   overflow-y: auto;
+  overflow-x: hidden;
   padding: 2.5rem;
   color: var(--text-primary);
   background: var(--bg-primary);
   border: 1px solid var(--border-color);
   border-radius: var(--border-radius);
   box-shadow: var(--shadow);
+  overscroll-behavior: contain;
+  -webkit-overflow-scrolling: touch;
 }
 
+/* Close Button */
 .modal-close {
-  position: absolute;
-  top: 1rem;
-  right: 1.25rem;
-  z-index: 1;
+  position: sticky;
+  top: 0;
+  float: right;
+  z-index: 10;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  width: 36px;
+  height: 36px;
+  margin: -1rem -1rem 0 0;
+
   color: var(--text-secondary);
-  background: transparent;
-  border: none;
-  font-size: 2rem;
+  background: var(--bg-card);
+  border: 1px solid var(--border-color);
+  border-radius: 50%;
+
+  font-size: 1.75rem;
   line-height: 1;
   cursor: pointer;
 }
@@ -147,6 +174,7 @@ defineEmits(['close'])
   max-width: 100%;
   height: auto;
   object-fit: contain;
+  border-radius: 20px;
 }
 
 /* Shared project sections */
@@ -187,6 +215,7 @@ defineEmits(['close'])
   text-decoration: underline;
 }
 
+/* Project logo backgrounds */
 .project-logo.light-bg-project-image {
   background: #fff;
   border-radius: 28px;
