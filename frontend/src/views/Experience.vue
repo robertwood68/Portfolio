@@ -34,7 +34,7 @@
           </div>
           <span>
             I began working at Dataforma, Inc. as an intern during my senior year of college, and was brought on
-            full time after graduating from York College in December of 2024. My work while there consisted of the
+            full time after graduating from York College in December of 2024. My work there consisted of the
             following tasks:
           </span>
 
@@ -75,7 +75,7 @@
           </div>
           <span>
             I interned at Multi-Dimensional Integration as a software/controls engineer during the summer of 2023.
-            My work while there consisted of the following tasks:
+            My work there consisted of the following tasks:
           </span>
 
           <ul class="experience-details">
