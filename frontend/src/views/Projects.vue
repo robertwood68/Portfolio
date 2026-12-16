@@ -79,16 +79,16 @@
 <script setup>
 import { ref, computed } from 'vue'
 
-import GurtModal from '../components/projects/GurtModal.vue'
-import BeatBuddyModal from '../components/projects/BeatBuddyModal.vue'
-import RevMetrixModal from '../components/projects/RevMetrixModal.vue'
-import DotNETBotNetModal from '../components/projects/DotNETBotNetModal.vue'
-import PCOMMModal from '../components/projects/PCOMMModal.vue'
-import TempleModal from "../components/projects/TempleModal.vue";
-import HomeServerModal from "../components/projects/HomeServerModal.vue";
-import HomemadeAlexaModal from "../components/projects/HomemadeAlexaModal.vue";
-import PacManModal from '../components/projects/PacManModal.vue'
-import JimmysPizzaModal from "../components/projects/JimmysPizzaModal.vue";
+import GurtModal from '../components/modal/projects/GurtModal.vue'
+import BeatBuddyModal from '../components/modal/projects/BeatBuddyModal.vue'
+import RevMetrixModal from '../components/modal/projects/RevMetrixModal.vue'
+import DotNETBotNetModal from '../components/modal/projects/DotNETBotNetModal.vue'
+import PCOMMModal from '../components/modal/projects/PCOMMModal.vue'
+import TempleModal from "../components/modal/projects/TempleModal.vue";
+import HomeServerModal from "../components/modal/projects/HomeServerModal.vue";
+import HomemadeAlexaModal from "../components/modal/projects/HomemadeAlexaModal.vue";
+import PacManModal from '../components/modal/projects/PacManModal.vue'
+import JimmysPizzaModal from "../components/modal/projects/JimmysPizzaModal.vue";
 
 const selectedProject = ref(null)
 const activeFilter = ref('all')
@@ -107,7 +107,7 @@ const projects = [
     ]
   },
   { name: 'Personal Homelab', id: 'homeserver', image: '/images/server.png', type: 'solo',
-    description: 'An Ubuntu-based home server consisting of self-hosted applications, a media server, and personal projects with GitHub Actions CI/CD.'
+    description: 'An Ubuntu-based home server consisting of self-hosted applications, a media server, and personal modal with GitHub Actions CI/CD.'
   },
   { name: 'Homemade Alexa', id: 'homemadealexa', image: '/images/raspPi.jpg', type: 'solo',
     description: 'A Raspberry Pi 5-based Home Assistant voice assistant with locally hosted voice commands and responses.'

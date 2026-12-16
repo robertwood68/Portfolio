@@ -1,6 +1,6 @@
 
 <script setup>
-import ProjectModal from './ProjectModal.vue'
+import ProjectModal from '../ProjectModal.vue'
 
 defineEmits(['close'])
 

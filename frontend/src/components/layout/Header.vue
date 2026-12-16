@@ -16,7 +16,7 @@
 </template>
 
 <script setup>
-import ThemeToggle from './ThemeToggle.vue'
+import ThemeToggle from '../common/ThemeToggle.vue'
 
 defineEmits(['menu-toggle'])
 </script>
