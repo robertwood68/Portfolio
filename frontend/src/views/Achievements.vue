@@ -71,7 +71,7 @@ const achievements = [
     title: 'Second Place Best of Show Winner - YCP Hacks 2023',
     term: 'November 2023',
     description:
-        "Won Second Place in the Best of Show category at York College's annual Hackathon, YCP Hacks, for the development of DotNETBotNet with my teammates."
+        "Won Second Place in the Best of Show category at York College's annual Hackathon, YCP Hacks, for the development of .NETBotNet with my teammates."
   },
 ]
 </script>
