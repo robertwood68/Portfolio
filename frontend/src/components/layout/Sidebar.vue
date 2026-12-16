@@ -126,6 +126,7 @@ onUnmounted(() => {
 })
 </script>
 
+
 <style scoped>
 
 /* Sidebar */
@@ -159,6 +160,7 @@ onUnmounted(() => {
   align-items: center;
   text-align: center;
   margin-bottom: 2.5rem;
+  flex-shrink: 0;
 }
 
 .profile-image-container {
@@ -242,6 +244,7 @@ onUnmounted(() => {
   justify-content: center;
   padding-top: 1.5rem;
   border-top: 1px solid var(--border-color);
+  flex-shrink: 0;
 }
 
 /* Mobile */
@@ -252,6 +255,19 @@ onUnmounted(() => {
     width: 240px;
     transform: translateX(-100%);
     transition: transform var(--transition-speed) ease;
+
+    overflow-y: auto;
+    overflow-x: hidden;
+    overscroll-behavior: contain;
+    -webkit-overflow-scrolling: touch;
+
+    /* Hide scrollbar */
+    scrollbar-width: none;
+    -ms-overflow-style: none;
+
+    .app-sidebar::-webkit-scrollbar {
+      display: none;
+    }
   }
 
   .app-sidebar.mobile-open {
@@ -272,4 +288,5 @@ onUnmounted(() => {
     display: none;
   }
 }
+
 </style>

@@ -51,27 +51,28 @@ const skillCategories = [
     skills: [
       { name: 'JavaScript', icon: 'bi bi-filetype-js', experience: '4 years of experience' },
       { name: 'TypeScript', icon: 'bi bi-filetype-tsx', experience: '4 years of experience' },
-      { name: 'Kotlin', icon: 'bi bi-code-slash', experience: '3 years of experience' },
       { name: 'Java', icon: 'bi bi-filetype-java', experience: '4 years of experience' },
       { name: 'Python', icon: 'bi bi-filetype-py', experience: '4 years of experience' },
-      { name: 'C#', icon: 'bi bi-filetype-cs', experience: '1 year of experience' },
-      { name: 'C++', icon: 'bi bi-code-slash', experience: '2 years of experience' },
-      { name: 'C', icon: 'bi bi-code-slash', experience: '2 years of experience' },
-      { name: 'Swift', icon: 'bi bi-code-slash', experience: '1 year of experience' },
       { name: 'HTML', icon: 'bi bi-filetype-html', experience: '4 years of experience' },
       { name: 'CSS', icon: 'bi bi-filetype-css', experience: '4 years of experience' },
-      { name: 'XML', icon: 'bi bi-filetype-xml', experience: '>1 year of experience' },
+      { name: 'Kotlin', icon: 'bi bi-code-slash', experience: '3 years of experience' },
       { name: 'SQL', icon: 'bi bi-database', experience: '3 years of experience' },
-      { name: 'MIPS Assembly', icon: 'bi bi-cpu', experience: '3 years of experience' }
+      { name: 'MIPS Assembly', icon: 'bi bi-cpu', experience: '2 years of experience' },
+      { name: 'C++', icon: 'bi bi-code-slash', experience: '2 years of experience' },
+      { name: 'C', icon: 'bi bi-code-slash', experience: '2 years of experience' },
+      { name: 'C#', icon: 'bi bi-filetype-cs', experience: '1 year of experience' },
+      { name: 'Swift', icon: 'bi bi-code-slash', experience: '1 year of experience' },
+      { name: 'XML', icon: 'bi bi-filetype-xml', experience: '>1 year of experience' },
+
     ]
   },
   {
     title: 'Frameworks & Technologies',
     skills: [
       { name: 'Vue.js', icon: 'bi bi-filetype-js', experience: '3 years of experience' },
-      { name: 'Spring Boot', icon: 'bi bi-leaf', experience: '2 years of experience' },
       { name: 'Node.js', icon: 'bi bi-node-plus', experience: '3 years of experience' },
       { name: 'Java Server Pages (JSP)', icon: 'bi bi-filetype-java', experience: '3 years of experience' },
+      { name: 'Spring Boot', icon: 'bi bi-leaf', experience: '2 years of experience' },
       { name: 'Bootstrap', icon: 'bi bi-bootstrap', experience: '2 years of experience' },
       { name: 'GraphQL', icon: 'bi bi-diagram-3', experience: '2 years of experience' },
       { name: 'Godot', icon: 'bi bi-controller', experience: '>1 year of experience' },
