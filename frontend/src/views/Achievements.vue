@@ -5,7 +5,7 @@
       <h2>Achievements</h2>
       <div class="heading-accent"></div>
       <div class="section-intro">
-        <h4>Throughout my education and life, I have given my best effort to tasks I've taken on. The following achievements
+        <h4>Throughout my life, I have given my best effort to tasks I've taken on. The following achievements
           are recognition of the work that I've put in to any tasks thrown at me:</h4>
       </div>
     </div>
