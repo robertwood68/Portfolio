@@ -64,7 +64,7 @@ const mobileMenuOpen = ref(false)
 
 .portfolio-section {
   min-height: 100vh;
-  scroll-margin-top: var(--header-height);
+  scroll-margin-top: 1rem;
   padding: 3.5rem clamp(1.5rem, 4vw, 5rem);
 }
 
@@ -75,7 +75,8 @@ const mobileMenuOpen = ref(false)
   }
 
   .portfolio-section {
-    padding: 2.5rem 1.25rem;
+    scroll-margin-top: var(--header-height);
+    padding: 2.0rem clamp(1.5rem, 4vw, 5rem);
   }
 }
 </style>

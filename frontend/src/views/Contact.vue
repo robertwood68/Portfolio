@@ -3,6 +3,9 @@
     <div class="section-heading">
       <h2>Contact Me</h2>
       <div class="heading-accent"></div>
+      <div class="section-intro">
+        <h4>Please don't hesitate to get in touch with me if you want any more information!</h4>
+      </div>
     </div>
 
     <div class="contact-links">
@@ -27,8 +30,39 @@
         </div>
       </a>
     </div>
+
+    <div class="about-confetti">
+      <p>
+        It isn't much, but I don't have the heart to get rid of the confetti.
+        Click the button for a good time.
+      </p>
+
+      <button
+          type="button"
+          class="btn btn-primary"
+          @click="toggleConfetti"
+      >
+        {{ confettiActive ? 'Deactivate' : 'Activate' }}
+      </button>
+    </div>
   </div>
 </template>
+
+<script setup>
+import { ref } from 'vue'
+
+const confettiActive = ref(false)
+
+function toggleConfetti() {
+  if (confettiActive.value) {
+    window.confetti.stop()
+    confettiActive.value = false
+  } else {
+    window.confetti.start()
+    confettiActive.value = true
+  }
+}
+</script>
 
 <style scoped>
 .contact-page {
@@ -51,6 +85,14 @@
   height: 4px;
   background: var(--accent);
   border-radius: 4px;
+  margin-bottom: 1rem;
+}
+
+.section-intro h4 {
+  margin: 0;
+  color: var(--text-secondary);
+  font-size: 1.15rem;
+  font-weight: 500;
 }
 
 .contact-links {
@@ -96,9 +138,35 @@
   overflow-wrap: anywhere;
 }
 
-@media (max-width: 600px) {
+.about-confetti {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 2rem;
+  margin-top: 5rem;
+  padding: 1.5rem 2rem;
+  background: var(--bg-secondary);
+  border: 1px solid var(--border-color);
+  border-radius: var(--border-radius);
+}
+
+.about-confetti p {
+  margin: 0;
+  color: var(--text-secondary);
+  font-size: 1rem;
+}
+
+.about-confetti button {
+  flex-shrink: 0;
+}
+
+@media (max-width: 768px) {
   .contact-links {
     grid-template-columns: 1fr;
+  }
+  .about-confetti {
+    align-items: flex-start;
+    flex-direction: column;
   }
 }
 </style>

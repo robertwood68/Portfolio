@@ -12,6 +12,10 @@ defineProps({
   logoLink: {
     type: String,
     default: null
+  },
+  logoClass: {
+    type: String,
+    default: null
   }
 })
 
@@ -36,7 +40,7 @@ defineEmits(['close'])
 
           <a
               v-if="logoLink"
-              class="project-logo"
+              :class="['project-logo', logoClass]"
               :href="logoLink"
               target="_blank"
               rel="noopener noreferrer"
@@ -44,7 +48,7 @@ defineEmits(['close'])
             <img :src="logo" :alt="`${title} logo`" />
           </a>
 
-          <div v-else class="project-logo">
+          <div v-else :class="['project-logo', logoClass]">
             <img :src="logo" :alt="`${title} logo`" />
           </div>
         </section>
@@ -181,6 +185,25 @@ defineEmits(['close'])
 .project-detail :deep(.project-section a:hover) {
   color: var(--accent-hover);
   text-decoration: underline;
+}
+
+.project-logo.light-bg-project-image {
+  background: #fff;
+  border-radius: 28px;
+  overflow: hidden;
+}
+
+.project-logo.darker-bg-project-image {
+  background: #ccc;
+  border-radius: 28px;
+  overflow: hidden;
+}
+
+.project-logo.net-bg-project-image {
+  background: none;
+  border: none;
+  overflow: hidden;
+  box-shadow: none;
 }
 
 /* Responsive layout */

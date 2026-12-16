@@ -4,16 +4,17 @@
     <div class="section-heading">
       <h2>Professional Experience</h2>
       <div class="heading-accent"></div>
-      <br>
-      <a
-          href="/pdfs/Resume%20-%20November%2017,%202026.pdf"
-          class="resume-download"
-          download
-      >
-        <i class="bi bi-file-earmark-pdf"></i>
-        Download My Resume
-        <i class="bi bi-download"></i>
-      </a>
+      <div class="section-intro">
+        <h4>The following is a look into my work experience so far. If you'd like more information, feel free to
+          <a
+            href="/pdfs/Wood%20-%20Resume%20-%20November%2017,%202026.pdf"
+            class="resume-download"
+            target="_blank"
+          >view my resume
+            <i class="bi bi-download"></i>
+          </a>
+        </h4>
+      </div>
     </div>
 
     <div class="experience-timeline">
@@ -31,6 +32,11 @@
             </div>
             <span class="experience-date">June 2024 – November 2026</span>
           </div>
+          <span>
+            I began working at Dataforma, Inc. as an intern during my senior year of college, and was brought on
+            full time after graduating from York College in December of 2024. My work while there consisted of the
+            following tasks:
+          </span>
 
           <ul class="experience-details">
             <li>Plan and lead legacy module rebuilds, new feature development, and Agile project boards.</li>
@@ -42,9 +48,12 @@
 
           <div class="experience-tags">
             <span>Kotlin</span>
-            <span>Vue.js</span>
+            <span>Java</span>
             <span>GraphQL</span>
+            <span>REST API</span>
+            <span>Vue.js</span>
             <span>JSP</span>
+            <span>SQL</span>
             <span>Claude Code</span>
           </div>
         </div>
@@ -64,6 +73,10 @@
             </div>
             <span class="experience-date">May 2023 – July 2023</span>
           </div>
+          <span>
+            I interned at Multi-Dimensional Integration as a software/controls engineer during the summer of 2023.
+            My work while there consisted of the following tasks:
+          </span>
 
           <ul class="experience-details">
             <li>Develop PLC-based SCADA applications using Ignition.</li>
@@ -96,6 +109,11 @@
             </div>
             <span class="experience-date">May 2016 – December 2024</span>
           </div>
+          <span>
+            I began working for New Living Transition Services LLC. when I was 15 years old. A family friend owns the
+            business and one of my brothers recommended me to fill in one day. From there, I continued to work for them
+            through December of 2024. The tasks of the job were as follows:
+          </span>
 
           <ul class="experience-details">
             <li>Assist clients with relocation, disposal of property and hazardous materials, and clear-out of unoccupied homes.</li>
@@ -133,6 +151,14 @@
   height: 4px;
   background: var(--accent);
   border-radius: 4px;
+  margin-bottom: 1rem;
+}
+
+.section-intro h4 {
+  margin: 0;
+  color: var(--text-secondary);
+  font-size: 1.15rem;
+  font-weight: 500;
 }
 
 /* Experience Timeline */
@@ -318,3 +344,5 @@
   }
 }
 </style>
+<script setup lang="ts">
+</script>

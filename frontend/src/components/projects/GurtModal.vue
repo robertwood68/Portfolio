@@ -10,6 +10,7 @@ defineEmits(['close'])
       title="Gurt - Programming Language"
       logo="/images/gurt.png"
       logo-link="https://github.com/robertwood68/Gurt"
+      logo-class="light-bg-project-image"
       @close="$emit('close')"
   >
     <section class="project-section">
@@ -68,6 +69,20 @@ defineEmits(['close'])
         goal for me, I decided what better way to put the joke to use than to
         create a language that has the name, with its logo being a goose, that
         I can use to develop real world applications.
+      </p>
+    </section>
+
+    <section class="project-section">
+      <h2>Project Links</h2>
+      <p>
+        <a
+            href="https://github.com/robertwood68/Gurt"
+            target="_blank"
+            rel="noopener noreferrer"
+        >
+          <i class="bi bi-github"></i>
+          GitHub Repository
+        </a>
       </p>
     </section>
   </ProjectModal>

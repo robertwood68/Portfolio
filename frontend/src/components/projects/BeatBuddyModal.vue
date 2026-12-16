@@ -10,6 +10,7 @@ defineEmits(['close'])
       title="BeatBuddy - Music Bot"
       logo="/images/BB.png"
       logo-link="https://beatbuddy.robertwood.dev"
+      logo-class="darker-bg-project-image"
       @close="$emit('close')"
   >
     <section class="project-section">
@@ -101,6 +102,32 @@ defineEmits(['close'])
         >
           GitHub repository
         </a>.
+      </p>
+    </section>
+
+    <section class="project-section">
+      <h2>Project Links</h2>
+
+      <p>
+        <a
+            href="https://beatbuddy.robertwood.dev"
+            target="_blank"
+            rel="noopener noreferrer"
+        >
+          <i class="bi bi-window-desktop"></i>
+          Visit the Application
+        </a>
+      </p>
+
+      <p>
+        <a
+            href="https://github.com/robertwood68/BeatBuddy_Music_Bot"
+            target="_blank"
+            rel="noopener noreferrer"
+        >
+          <i class="bi bi-github"></i>
+          GitHub Repository
+        </a>
       </p>
     </section>
   </ProjectModal>

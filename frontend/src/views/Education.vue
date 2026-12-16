@@ -4,6 +4,9 @@
     <div class="section-heading">
       <h2>Educational Background</h2>
       <div class="heading-accent"></div>
+      <div class="section-intro">
+        <h4>Below you'll find my academic history any related accomplishments that I made along the way:</h4>
+      </div>
     </div>
 
     <div class="education-timeline">
@@ -16,8 +19,9 @@
         <div class="education-content">
           <div class="education-header">
             <div>
-              <h3>B.S. Computer Science</h3>
+              <h3>Bachelor's in Computer Science</h3>
               <h4>York College of Pennsylvania</h4>
+              <span>Graduated with high honors in computer science with a minor in mathematics. </span>
             </div>
             <span class="education-date">December 2024</span>
           </div>
@@ -29,36 +33,24 @@
         </div>
       </article>
 
-      <!-- School 2 -->
+      <!-- Spring Grove Area High School -->
       <article class="education-item">
         <div class="timeline-icon">
-          <i class="bi bi-mortarboard-fill"></i>
+          <i class="bi bi-mortarboard"></i>
         </div>
 
         <div class="education-content">
           <div class="education-header">
             <div>
-              <h3>Program / Degree</h3>
-              <h4>School Name</h4>
+              <h3>High School Diploma</h3>
+              <h4>Spring Grove Area High School</h4>
+              <span>Graduated</span>
             </div>
-            <span class="education-date">Attendance Dates</span>
+            <span class="education-date">May 2019</span>
           </div>
-        </div>
-      </article>
 
-      <!-- School 3 -->
-      <article class="education-item">
-        <div class="timeline-icon">
-          <i class="bi bi-mortarboard-fill"></i>
-        </div>
-
-        <div class="education-content">
-          <div class="education-header">
-            <div>
-              <h3>Program / Degree</h3>
-              <h4>School Name</h4>
-            </div>
-            <span class="education-date">Attendance Dates</span>
+          <div class="education-details">
+            <span>GPA: 3.6</span>
           </div>
         </div>
       </article>
@@ -87,6 +79,14 @@
   height: 4px;
   background: var(--accent);
   border-radius: 4px;
+  margin-bottom: 1rem;
+}
+
+.section-intro h4 {
+  margin: 0;
+  color: var(--text-secondary);
+  font-size: 1.15rem;
+  font-weight: 500;
 }
 
 .education-timeline {
@@ -175,8 +175,8 @@
   color: var(--text-primary);
   background: var(--bg-secondary);
   border: 1px solid var(--border-color);
-  border-radius: 6px;
-  font-size: 0.95rem;
+  border-radius: 60px;
+  font-size: 0.75rem;
   font-weight: 600;
 }
 
@@ -210,3 +210,5 @@
   }
 }
 </style>
+<script setup lang="ts">
+</script>

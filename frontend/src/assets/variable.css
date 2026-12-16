@@ -23,20 +23,20 @@
 [data-bs-theme="light"] {
     color-scheme: light;
 
-    --bg-primary: #f5f7fa;
-    --bg-secondary: #eef1f5;
-    --bg-card: #ffffff;
+    --bg-primary: #eee2d0;
+    --bg-secondary: #e5d5bf;
+    --bg-card: #f8efe2;
 
-    --text-primary: #172033;
-    --text-secondary: #526078;
-    --text-muted: #8490a3;
+    --text-primary: #382c21;
+    --text-secondary: #705d4b;
+    --text-muted: #99836d;
 
-    --border-color: #dce2ea;
+    --border-color: #ddcbb3;
 
     --accent: #3478f6;
     --accent-hover: #2563d9;
 
-    --shadow: 0 4px 12px rgba(23, 32, 51, 0.06);
+    --shadow: 0 4px 12px rgba(75, 53, 32, 0.09);
 }
 
 /* ========================================

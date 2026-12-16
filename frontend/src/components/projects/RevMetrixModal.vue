@@ -10,6 +10,7 @@ defineEmits(['close'])
       title="RevMetrix"
       logo="/images/rm.png"
       logo-link="https://github.com/YCP-Rev-Metrix"
+      logo-class="darker-bg-project-image"
       @close="$emit('close')"
   >
     <section class="project-section">
@@ -54,19 +55,6 @@ defineEmits(['close'])
         </a>
         seen below and reading further on this page for other resources.
       </p>
-    </section>
-
-    <section class="project-section">
-      <h2>RevMetrix Wiki</h2>
-
-      <a
-          class="project-resource-image"
-          href="https://docs.revmetrix.io"
-          target="_blank"
-          rel="noopener noreferrer"
-      >
-        <img src="/images/wiki.png" alt="RevMetrix Wiki" />
-      </a>
     </section>
 
     <section class="project-section">
@@ -150,12 +138,26 @@ defineEmits(['close'])
     </section>
 
     <section class="project-section">
+      <h2>RevMetrix Wiki</h2>
+
+      <a
+          class="project-resource-image"
+          href="https://docs.revmetrix.io"
+          target="_blank"
+          rel="noopener noreferrer"
+      >
+        <img src="/images/wiki.png" alt="RevMetrix Wiki" />
+      </a>
+    </section>
+
+    <section class="project-section">
       <h2>Project Resources and Links</h2>
 
       <ul>
         <li>
           <a href="https://docs.revmetrix.io" target="_blank" rel="noopener noreferrer">
-            Documentation Wiki
+            <i class="bi bi-window-desktop"></i>
+            Visit the Documentation Wiki
           </a>
         </li>
         <li>
@@ -164,20 +166,23 @@ defineEmits(['close'])
               target="_blank"
               rel="noopener noreferrer"
           >
+            <i class="bi bi-book"></i>
             Fall 2023 Course Project Description
           </a>
         </li>
         <li>
           <a href="https://github.com/YCP-Rev-Metrix" target="_blank" rel="noopener noreferrer">
+            <i class="bi bi-github"></i>
             GitHub Organization
           </a>
         </li>
         <li>
           <a
-              href="https://drive.google.com/drive/folders/1Z_TtR7IVxIza5YR7sO4sxDVqkagdBix5?usp=drive_link"
-              target="_blank"
-              rel="noopener noreferrer"
+            href="https://drive.google.com/drive/folders/1Z_TtR7IVxIza5YR7sO4sxDVqkagdBix5?usp=drive_link"
+            target="_blank"
+            rel="noopener noreferrer"
           >
+            <i class="bi bi-google"></i>
             RevMetrix Google Drive
           </a>
         </li>

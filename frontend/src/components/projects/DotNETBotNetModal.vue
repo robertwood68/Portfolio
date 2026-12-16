@@ -20,6 +20,7 @@ const screenshots = [
       title=".NETBotNet"
       logo="/images/dnbn.png"
       logo-link="https://github.com/YCPHacks2023-Botnet"
+      logo-class="net-bg-project-image"
       @close="$emit('close')"
   >
     <section class="project-section">
@@ -46,28 +47,6 @@ const screenshots = [
         project. Below, you can find some screenshots of the user interface to
         get a better idea of how the botnet is managed:
       </p>
-    </section>
-
-    <section class="project-section">
-      <h2>User Interface Screenshots</h2>
-
-      <div class="screenshot-gallery">
-        <div
-            v-for="screenshot in screenshots"
-            :key="screenshot.image"
-            class="screenshot-item"
-        >
-          <h3>{{ screenshot.title }}</h3>
-
-          <a
-              :href="screenshot.image"
-              target="_blank"
-              rel="noopener noreferrer"
-          >
-            <img :src="screenshot.image" :alt="screenshot.title" />
-          </a>
-        </div>
-      </div>
     </section>
 
     <section class="project-section">
@@ -113,7 +92,7 @@ const screenshots = [
         where all tasks could be monitored and assigned from, along with the
         location of the worker, the specs of the machine it is running on, and
         its live terminal output. At the end of the event, my team and I ended
-        up winning second place overall out of 26 teams.
+        up winning Second Place in the Best of Show category out of 26 teams.
       </p>
 
       <p>
@@ -132,6 +111,52 @@ const screenshots = [
         my final for when I take the class in the Fall of 2024. So, I did just
         that, and our project was voted first place out of all the projects
         from the Ethics course that semester.
+      </p>
+    </section>
+
+    <section class="project-section">
+      <h2>User Interface Screenshots</h2>
+
+      <div class="screenshot-gallery">
+        <div
+            v-for="screenshot in screenshots"
+            :key="screenshot.image"
+            class="screenshot-item"
+        >
+          <h3>{{ screenshot.title }}</h3>
+
+          <a
+              :href="screenshot.image"
+              target="_blank"
+              rel="noopener noreferrer"
+          >
+            <img :src="screenshot.image" :alt="screenshot.title" />
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <section class="project-section">
+      <h2>Project Links</h2>
+      <p>
+        <a
+            href="https://github.com/YCPHacks2023-Botnet"
+            target="_blank"
+            rel="noopener noreferrer"
+        >
+          <i class="bi bi-github"></i>
+          GitHub Organization
+        </a>
+      </p>
+      <p>
+        <a
+            href="https://devpost.com/software/dotnetbotnet"
+            target="_blank"
+            rel="noopener noreferrer"
+        >
+          <i class="bi bi-window-desktop"></i>
+          Devpost Project Page
+        </a>
       </p>
     </section>
   </ProjectModal>

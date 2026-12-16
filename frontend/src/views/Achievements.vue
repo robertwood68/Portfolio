@@ -4,12 +4,11 @@
     <div class="section-heading">
       <h2>Achievements</h2>
       <div class="heading-accent"></div>
+      <div class="section-intro">
+        <h4>Throughout my education and life, I have given my best effort to tasks I've taken on. The following achievements
+          are recognition of the work that I've put in to any tasks thrown at me:</h4>
+      </div>
     </div>
-
-    <p class="achievements-intro">
-      Throughout my education and life, I have given my best effort to tasks I've taken on. The following achievements
-      are recognition of the work that I've put in to any tasks thrown at me:
-    </p>
 
     <div class="awards-heading">
       <h3>
@@ -57,11 +56,23 @@ const achievements = [
         'Graduated Summa Cum Laude from York College of Pennsylvania with a 3.87 GPA.'
   },
   {
+    title: "Hacker's Choice Category Winner - YCP Hacks 2024",
+    term: 'November 2024',
+    description:
+        "Won the Hackers Choice category at York College's annual Hackathon, YCP Hacks, for the creation of Jimmy's Pizzeria."
+  },
+  {
     title: "Dean's List",
     term: 'Fall 2021 – Spring 2024',
     description:
         "Earned Dean's List recognition by maintaining a GPA above 3.5."
-  }
+  },
+  {
+    title: 'Second Place Best of Show Winner - YCP Hacks 2023',
+    term: 'November 2023',
+    description:
+        "Won Second Place in the Best of Show category at York College's annual Hackathon, YCP Hacks, for the development of DotNETBotNet with my teammates."
+  },
 ]
 </script>
 
@@ -86,13 +97,14 @@ const achievements = [
   height: 4px;
   background: var(--accent);
   border-radius: 4px;
+  margin-bottom: 1rem;
 }
 
-.achievements-intro {
-  margin-bottom: 3rem;
+.section-intro h4 {
+  margin: 0;
   color: var(--text-secondary);
   font-size: 1.15rem;
-  line-height: 1.8;
+  font-weight: 500;
 }
 
 .awards-heading {

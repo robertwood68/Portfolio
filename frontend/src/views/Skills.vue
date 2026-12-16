@@ -4,6 +4,9 @@
     <div class="section-heading">
       <h2>Skill Set</h2>
       <div class="heading-accent"></div>
+      <div class="section-intro">
+        <h4>Below you'll find lists of technical skills and technologies I have experience working with:</h4>
+      </div>
     </div>
 
     <div class="skills-content">
@@ -57,21 +60,23 @@ const skillCategories = [
       { name: 'Swift', icon: 'bi bi-code-slash', experience: '1 year of experience' },
       { name: 'HTML', icon: 'bi bi-filetype-html', experience: '4 years of experience' },
       { name: 'CSS', icon: 'bi bi-filetype-css', experience: '4 years of experience' },
-      { name: 'XML', icon: 'bi bi-filetype-xml' },
-      { name: 'SQL', icon: 'bi bi-database' },
+      { name: 'XML', icon: 'bi bi-filetype-xml', experience: '>1 year of experience' },
+      { name: 'SQL', icon: 'bi bi-database', experience: '3 years of experience' },
       { name: 'MIPS Assembly', icon: 'bi bi-cpu', experience: '3 years of experience' }
     ]
   },
   {
     title: 'Frameworks & Technologies',
     skills: [
-      { name: 'Vue.js', icon: 'bi bi-filetype-vue', experience: '3 years of experience' },
-      { name: 'Spring Boot', icon: 'bi bi-leaf' },
+      { name: 'Vue.js', icon: 'bi bi-filetype-js', experience: '3 years of experience' },
+      { name: 'Spring Boot', icon: 'bi bi-leaf', experience: '2 years of experience' },
       { name: 'Node.js', icon: 'bi bi-node-plus', experience: '3 years of experience' },
       { name: 'Java Server Pages (JSP)', icon: 'bi bi-filetype-java', experience: '3 years of experience' },
-      { name: 'Bootstrap', icon: 'bi bi-bootstrap' },
-      { name: 'GraphQL', icon: 'bi bi-diagram-3' },
-      { name: 'Unreal Engine', icon: 'bi bi-controller' }
+      { name: 'Bootstrap', icon: 'bi bi-bootstrap', experience: '2 years of experience' },
+      { name: 'GraphQL', icon: 'bi bi-diagram-3', experience: '2 years of experience' },
+      { name: 'Godot', icon: 'bi bi-controller', experience: '>1 year of experience' },
+      { name: 'Unity', icon: 'bi bi-controller', experience: '>1 year of experience' },
+      { name: 'Unreal Engine', icon: 'bi bi-controller', experience: '>1 year of experience' }
     ]
   },
   {
@@ -93,9 +98,10 @@ const skillCategories = [
       { name: 'Git', icon: 'bi bi-git' },
       { name: 'GitHub Actions', icon: 'bi bi-github' },
       { name: 'GitLab', icon: 'bi bi-gitlab' },
+      { name: 'Gitea', icon: 'bi bi-git' },
       { name: 'Linux CLI', icon: 'bi bi-terminal' },
-      { name: 'Claude Code', icon: 'bi bi-robot' },
-      { name: 'ChatGPT', icon: 'bi bi-chat-dots' },
+      { name: 'Claude Code', icon: 'bi bi-claude' },
+      { name: 'ChatGPT', icon: 'bi bi-openai' },
       { name: 'Prompt Engineering', icon: 'bi bi-braces' }
     ]
   }
@@ -123,6 +129,14 @@ const skillCategories = [
   height: 4px;
   background: var(--accent);
   border-radius: 4px;
+  margin-bottom: 1rem;
+}
+
+.section-intro h4 {
+  margin: 0;
+  color: var(--text-secondary);
+  font-size: 1.15rem;
+  font-weight: 500;
 }
 
 .skills-list {

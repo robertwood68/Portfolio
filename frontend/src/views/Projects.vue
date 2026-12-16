@@ -1,8 +1,11 @@
 <template>
   <div class="projects-page">
     <div class="section-heading">
-      <h2>Projects</h2>
+      <h2>Project Portfolio</h2>
       <div class="heading-accent"></div>
+      <div class="section-intro">
+        <h4>Below you'll find any of the solo or group projects that I have worked on since I began programming in 2020:</h4>
+      </div>
     </div>
 
     <!-- Project Filters -->
@@ -43,7 +46,9 @@
       >
         <div
             class="project-image"
-            :class="{ 'empty-bg-project-image': project.id === 'gurt' || project.id === 'temple' }"
+            :class="{ 'light-bg-project-image': project.id === 'gurt' || project.id === 'temple' || project.id === 'pacman'},
+            { '.net-bg-project-image': project.id === 'dotnetbotnet'},
+            { 'darker-bg-project-image': project.id === 'jimmy' || project.id === 'pcomm' || project.id === 'beatbuddy' || project.id === 'revmetrix' || project.id === 'homeserver'}"
         >
           <img
               v-if="project.image"
@@ -82,6 +87,8 @@ import PCOMMModal from '../components/projects/PCOMMModal.vue'
 import TempleModal from "../components/projects/TempleModal.vue";
 import HomeServerModal from "../components/projects/HomeServerModal.vue";
 import HomemadeAlexaModal from "../components/projects/HomemadeAlexaModal.vue";
+import PacManModal from '../components/projects/PacManModal.vue'
+import JimmysPizzaModal from "../components/projects/JimmysPizzaModal.vue";
 
 const selectedProject = ref(null)
 const activeFilter = ref('all')
@@ -92,19 +99,23 @@ const projects = [
   { name: 'RevMetrix', image: '/images/rm.png', id: 'revmetrix', type: 'group' },
   { name: '.NETBotNet', image: '/images/dnbn.png', id: 'dotnetbotnet', type: 'group' },
   { name: 'YCP Personalized Commencement Ceremony', image: '/images/YCP.png', id: 'pcomm', type: 'group' },
-  { name: 'Cookbook & Workout Tracker', id: 'temple', image: '/images/temple.png', type: 'solo',
+  { name: 'Temple: Cookbook & Workout Tracker', id: 'temple', image: '/images/temple.png', type: 'solo',
     description: 'A multi-user cookbook and workout tracking application built with Kotlin, Vue.js, and Docker.',
     links: [
       { label: 'Live Website', url: 'https://temple.bobgurt.net' },
       { label: 'GitHub Repository', url: 'https://github.com/robertwood68/roommate-recipes' }
     ]
   },
-  { name: 'Home Server', id: 'homeserver', image: '/images/server.png', type: 'solo',
-    description: 'An Ubuntu-based home server hosting self-hosted applications, a media server, and personal projects with GitHub Actions CI/CD.'
+  { name: 'Personal Homelab', id: 'homeserver', image: '/images/server.png', type: 'solo',
+    description: 'An Ubuntu-based home server consisting of self-hosted applications, a media server, and personal projects with GitHub Actions CI/CD.'
   },
   { name: 'Homemade Alexa', id: 'homemadealexa', image: '/images/raspPi.jpg', type: 'solo',
     description: 'A Raspberry Pi 5-based Home Assistant voice assistant with locally hosted voice commands and responses.'
-  }
+  },
+  { name: '3D Top-Down Pac-Man', id: 'pacman', image: '/images/pacman.png', type: 'solo',
+    description: 'A 3D recreation of Pac-Man built in Unreal Engine 5.8 using Blueprints, featuring player movement, grid-based maze logic, and AI-controlled ghosts.',
+  },
+  { name: "Jimmy's Pizzeria", id: 'jimmy', image: '/images/jimmy.png', type: 'solo'}
 ]
 
 const modalComponents = {
@@ -115,7 +126,9 @@ const modalComponents = {
   pcomm: PCOMMModal,
   temple: TempleModal,
   homeserver: HomeServerModal,
-  homemadealexa: HomemadeAlexaModal
+  homemadealexa: HomemadeAlexaModal,
+  pacman: PacManModal,
+  jimmy: JimmysPizzaModal
 }
 
 const filteredProjects = computed(() => {
@@ -158,6 +171,14 @@ function openProject(project) {
   height: 4px;
   background: var(--accent);
   border-radius: 4px;
+  margin-bottom: 1rem;
+}
+
+.section-intro h4 {
+  margin: 0;
+  color: var(--text-secondary);
+  font-size: 1.15rem;
+  font-weight: 500;
 }
 
 /* Project Filters */
@@ -177,7 +198,6 @@ function openProject(project) {
   color: var(--text-secondary);
   background: transparent;
   border: none;
-  border-right: 1px solid var(--border-color);
   font-size: 1rem;
   cursor: pointer;
   transition: all var(--transition-speed) ease;
@@ -223,8 +243,8 @@ function openProject(project) {
   display: flex;
   align-items: center;
   justify-content: center;
-  width: 155px;
-  height: 155px;
+  width: 135px;
+  height: 135px;
   margin-bottom: 0.75rem;
   transition: transform var(--transition-speed) ease;
 }
@@ -236,10 +256,23 @@ function openProject(project) {
   border-radius: 28px;
 }
 
-.empty-bg-project-image {
+.light-bg-project-image {
   background: #fff;
   border-radius: 28px;
   overflow: hidden;
+}
+
+.darker-bg-project-image {
+  background: #ccc;
+  border-radius: 28px;
+  overflow: hidden;
+}
+
+.net-bg-project-image {
+  background: none;
+  border: none;
+  overflow: hidden;
+  box-shadow: none;
 }
 
 .project-card:hover .project-image {
@@ -275,8 +308,8 @@ function openProject(project) {
   }
 
   .project-image {
-    width: 130px;
-    height: 130px;
+    width: 110px;
+    height: 110px;
   }
 }
 

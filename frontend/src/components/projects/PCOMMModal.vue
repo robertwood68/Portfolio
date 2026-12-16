@@ -10,6 +10,7 @@ defineEmits(['close'])
       title="YCP Personalized Commencement Ceremony"
       logo="/images/YCP.png"
       logo-link="https://github.com/bsimmons123/YCP_Personalized_Commencement"
+      logo-class="darker-bg-project-image"
       @close="$emit('close')"
   >
     <section class="project-section">
@@ -24,6 +25,74 @@ defineEmits(['close'])
         them to a livestream of the ceremony, or search an existing student's
         name in order to see their content in the event that the user missed
         the ceremony entirely.
+      </p>
+    </section>
+
+    <section class="project-section">
+      <h2>Project Background</h2>
+
+      <p>
+        At first, the YCP Personalized Commencement Ceremony project was meant
+        to be a self-learning experience for myself and my three peers to gain
+        experience using HTML, CSS, JavaScript, Java, and Java Server Pages to
+        build a web application, but it soon turned into so much more than
+        that. Starting at the beginning of February 2022, my peers and I began
+        the backend development of the project, such as model classes
+        implementing inheritance, controller classes that would be used in the
+        servlets, and simple servlets. Soon after, we began to work on the
+        frontend development of the application, using JSP's to build our HTML
+        and CSS, along with implementing JavaScript and Java logic into the
+        JSP's using JSTL. We rolled out our first version of the project, which
+        consisted of three simple web pages connecting to each other through
+        onClick functions linked to certain buttons. After another month or so
+        of hard work, my peers and I released what we called our "final
+        project", though we still saw some things that we could improve. Our
+        final release consisted of the pages that are listed above plus a page
+        for a successful search, five of which are dependent on login
+        credentials to reach (all except for the login page itself and the
+        preview page that the user is sent to when they search for a student).
+        The final release was hosted on a remote server and used to run a mock
+        ceremony, and the mock ceremony was viewable on computer or mobile
+        through a twitch livestream.
+      </p>
+
+      <p>
+        Seeing as our professor said that most groups would not finish their
+        projects, we made it our goal to, at the end of the semester, present a
+        stable, fully functional, and feature-rich web application that
+        exceeded the initial requirements/expectations that we received at the
+        start of the semester. Needless to say, we were able to achieve this
+        goal and present the application to our professors and classmates. Not
+        only this, but we also added accounts to our database for each one of
+        the students in our class and invited them to add content to their
+        profiles, which we looked through and approved or disapproved of prior
+        to the presentation. During the presentation, each one of our
+        classmates got in line, scanned the QR codes from their profiles, and
+        had their content displayed. At the end of the presentation, our
+        professor logged into his account on the application and scanned the
+        QR codes that output the list of students who could not attend and the
+        message congratulating those who graduated during the ceremony. As the
+        presentation was taking place, the in-class peer mentors were able to
+        watch the mock ceremony on their phones through the livestream that we
+        set up.
+      </p>
+
+      <p>
+        Though the application has been taken off of the server due to memory
+        usage, we have since still been adding small updates and improvements
+        since our final presentation. If you are interested in seeing the
+        source code or cloning the project and running it yourself, you may do
+        so by heading over to our
+        <a
+            href="https://github.com/bsimmons123/YCP_Personalized_Commencement"
+            target="_blank"
+            rel="noopener noreferrer"
+        >
+          GitHub repository
+        </a>.
+        Here, you will find the full source code from start to finish, along
+        with instructions on how to get everything prepared to run the
+        application.
       </p>
     </section>
 
@@ -105,70 +174,16 @@ defineEmits(['close'])
     </section>
 
     <section class="project-section">
-      <h2>Project Background</h2>
-
+      <h2>Project Links</h2>
       <p>
-        At first, the YCP Personalized Commencement Ceremony project was meant
-        to be a self-learning experience for myself and my three peers to gain
-        experience using HTML, CSS, JavaScript, Java, and Java Server Pages to
-        build a web application, but it soon turned into so much more than
-        that. Starting at the beginning of February 2022, my peers and I began
-        the backend development of the project, such as model classes
-        implementing inheritance, controller classes that would be used in the
-        servlets, and simple servlets. Soon after, we began to work on the
-        frontend development of the application, using JSP's to build our HTML
-        and CSS, along with implementing JavaScript and Java logic into the
-        JSP's using JSTL. We rolled out our first version of the project, which
-        consisted of three simple web pages connecting to each other through
-        onClick functions linked to certain buttons. After another month or so
-        of hard work, my peers and I released what we called our "final
-        project", though we still saw some things that we could improve. Our
-        final release consisted of the pages that are listed above plus a page
-        for a successful search, five of which are dependent on login
-        credentials to reach (all except for the login page itself and the
-        preview page that the user is sent to when they search for a student).
-        The final release was hosted on a remote server and used to run a mock
-        ceremony, and the mock ceremony was viewable on computer or mobile
-        through a twitch livestream.
-      </p>
-
-      <p>
-        Seeing as our professor said that most groups would not finish their
-        projects, we made it our goal to, at the end of the semester, present a
-        stable, fully functional, and feature-rich web application that
-        exceeded the initial requirements/expectations that we received at the
-        start of the semester. Needless to say, we were able to achieve this
-        goal and present the application to our professors and classmates. Not
-        only this, but we also added accounts to our database for each one of
-        the students in our class and invited them to add content to their
-        profiles, which we looked through and approved or disapproved of prior
-        to the presentation. During the presentation, each one of our
-        classmates got in line, scanned the QR codes from their profiles, and
-        had their content displayed. At the end of the presentation, our
-        professor logged into his account on the application and scanned the
-        QR codes that output the list of students who could not attend and the
-        message congratulating those who graduated during the ceremony. As the
-        presentation was taking place, the in-class peer mentors were able to
-        watch the mock ceremony on their phones through the livestream that we
-        set up.
-      </p>
-
-      <p>
-        Though the application has been taken off of the server due to memory
-        usage, we have since still been adding small updates and improvements
-        since our final presentation. If you are interested in seeing the
-        source code or cloning the project and running it yourself, you may do
-        so by heading over to our
         <a
             href="https://github.com/bsimmons123/YCP_Personalized_Commencement"
             target="_blank"
             rel="noopener noreferrer"
         >
-          GitHub repository
-        </a>.
-        Here, you will find the full source code from start to finish, along
-        with instructions on how to get everything prepared to run the
-        application.
+          <i class="bi bi-github"></i>
+          GitHub Repository
+        </a>
       </p>
     </section>
   </ProjectModal>
